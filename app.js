@@ -6,20 +6,52 @@ const levels = () => [...document.querySelectorAll(".lv:checked")].map(e => +e.v
 
 let pool = [], S = null;
 
-/* ---------- Réglages ---------- */
+/* ---------- Chargement indépendant des banques ---------- */
+async function loadBank(path) {
+  const response = await fetch(path, { cache: "no-store" });
+  if (!response.ok) throw new Error(path + " : HTTP " + response.status);
+  const data = await response.json();
+  if (!Array.isArray(data)) throw new Error(path + " : format JSON invalide");
+  return data.filter(q => q && typeof q.q === "string" && typeof q.a === "string")
+    .map(q => ({...q, d: Number(q.d)}));
+}
+
 function updateCount() {
   const lv = levels(), k = pool.filter(q => lv.includes(q.d)).length;
-  $("#count").textContent = pool.length ? k.toLocaleString("fr-FR") + " questions disponibles" : "";
+  $("#count").textContent = k.toLocaleString("fr-FR") + " questions disponibles";
   $("#go").disabled = !k;
 }
-Promise.all([
-  fetch("data/questions_faciles.json").then(r => { if (!r.ok) throw new Error("questions_faciles.json"); return r.json(); }),
-  fetch("data/questions.json").then(r => { if (!r.ok) throw new Error("questions.json"); return r.json(); })
-]).then(([easy, regular]) => {
-  pool = [...easy, ...regular];
-  updateCount();
-}).catch(() => { $("#err").hidden = false; $("#count").hidden = true; });
+
+async function loadQuestions() {
+  $("#count").textContent = "Chargement des questions…";
+  const banks = [
+    "data/questions_faciles.json?v=20261201-2",
+    "data/questions_faciles_2.json?v=20261201-2",
+    "data/questions.json?v=20261201-2"
+  ];
+  const errors = [];
+  for (const path of banks) {
+    try {
+      const loaded = await loadBank(path);
+      pool.push(...loaded);
+      updateCount();
+    } catch (error) {
+      console.warn("Banque de questions non chargée :", error);
+      errors.push(path);
+    }
+  }
+  if (!pool.length) {
+    $("#count").textContent = "Aucune question n'a pu être chargée.";
+    $("#err").hidden = false;
+    $("#err").textContent = "Vérifiez que les fichiers JSON sont bien publiés sur GitHub Pages, puis rechargez la page.";
+  } else if (errors.length) {
+    $("#err").hidden = false;
+    $("#err").textContent = "Certaines banques n'ont pas pu être chargées ; les questions disponibles restent jouables.";
+  }
+}
 document.querySelectorAll(".lv").forEach(e => e.onchange = updateCount);
+loadQuestions();
+
 const setN = v => $("#n").value = Math.min(12, Math.max(2, v));
 $("#minus").onclick = () => setN(+$("#n").value - 1);
 $("#plus").onclick = () => setN(+$("#n").value + 1);
@@ -117,4 +149,3 @@ addEventListener("keydown", e => {
   if (k === "enter" || k === " " || k === "p") e.preventDefault();
   if (k === "enter") correct(); else if (k === " ") wrong(); else if (k === "p") pause();
 });
-[["#b-ok", correct], ["#b-ko", wrong], ["#b-p", pause]].forEach(([id, fn]) => $(id).onclick = e => { fn(); e.currentTarget.blur(); });
