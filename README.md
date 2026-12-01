@@ -51,6 +51,6 @@ et n’est pas écrasée par cette régénération.
 
 ## Licence des données
 
-Les 316 questions du niveau Très facile ont été rédigées pour ce projet. Les questions complémentaires viennent
+Les 947 questions du niveau Très facile ont été rédigées pour ce projet. Les questions complémentaires viennent
 d’[OpenQuizzDB](https://www.openquizzdb.org/) et sont sous licence
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
