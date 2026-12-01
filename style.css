@@ -1,0 +1,53 @@
+:root{--bg:#0a1634;--bg2:#13296a;--line:#3a55a0;--gold:#f5b82e;--ink:#f5f0e1;--mut:#9fb0d9;--red:#ff5d4d}
+*{box-sizing:border-box}
+html,body{min-height:100%;margin:0}
+body{background:radial-gradient(120% 90% at 50% 0%,var(--bg2),var(--bg) 70%) fixed;color:var(--ink);font:500 1.1rem/1.5 Lora,Georgia,serif}
+[hidden]{display:none!important}
+h1,.t,.nm,button,label,kbd,#a,#ov-t{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+main{min-height:100vh;padding:clamp(1rem,3vw,2.5rem);display:flex;flex-direction:column}
+.muted{color:var(--mut)} .small{font-size:.95rem} .credit{margin-top:2rem}
+kbd{display:inline-block;padding:0 .45em;border:1.5px solid currentColor;border-radius:.35em;font-size:.9em;opacity:.85}
+
+/* Réglages */
+.wrap{width:100%;max-width:34rem;margin:auto}
+.center{text-align:center}
+h1{font-size:clamp(3rem,9vw,5.5rem);line-height:1;margin:0 0 .4rem;font-weight:700;color:var(--gold)}
+.lead{font-size:1.25rem;margin:0 0 2rem}
+.row{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line)}
+.row label,.row .label{font-size:1.5rem;font-weight:500}
+.stepper{display:flex;gap:.4rem}
+input[type=number]{width:5rem;padding:.35rem .5rem;font:700 1.9rem "Barlow Condensed",Arial,sans-serif;text-align:center;color:var(--ink);background:rgba(255,255,255,.06);border:2px solid var(--line);border-radius:.5rem}
+.stepper button{width:3rem;font-size:1.9rem;line-height:1;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:.5rem;cursor:pointer}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{position:relative;padding:.3rem 1rem;font-size:1.3rem!important;border:2px solid var(--line);border-radius:2rem;cursor:pointer}
+.chip input{position:absolute;opacity:0}
+.chip:has(input:checked){background:var(--gold);border-color:var(--gold);color:#1b1300}
+.chip:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:3px}
+.primary{margin:2rem 0 .5rem;width:100%;padding:.7rem 1rem;font-size:2rem;font-weight:700;color:#1b1300;background:var(--gold);border:0;border-radius:.6rem;cursor:pointer}
+.primary:disabled{opacity:.4;cursor:wait}
+.err{color:var(--red)}
+
+/* Partie */
+#game{gap:clamp(1rem,3vh,2rem)}
+#players{list-style:none;margin:0;padding:.5rem 0;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+#players li{min-width:7.5rem;padding:.45rem 1rem;text-align:center;border:2px solid var(--line);border-radius:.6rem;background:rgba(255,255,255,.04);transition:transform .15s}
+.nm{display:block;font-size:1.1rem;color:var(--mut)}
+.t{display:block;font-size:clamp(1.9rem,4.5vw,3.4rem);font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+li.on{transform:scale(1.1);background:var(--gold);border-color:var(--gold);color:#1b1300}
+li.on .nm{color:#4a3500}
+li.low .t{color:var(--red)}
+li.on.low{background:var(--red);border-color:var(--red);color:#fff}
+li.on.low .t,li.on.low .nm{color:#fff}
+li.out{opacity:.3} li.out .nm{text-decoration:line-through}
+#card{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.2rem;width:100%;max-width:60rem;margin:0 auto}
+#q{margin:0;font-size:clamp(1.7rem,4.2vw,3.2rem);line-height:1.25;font-weight:600;text-wrap:balance}
+#a{margin:0;padding-left:1rem;border-left:.4rem solid var(--gold);color:var(--gold);font-size:clamp(1.8rem,4vw,3rem);font-weight:700}
+#theme,#n-an{margin:0;font-size:1rem}
+.controls{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center}
+.controls button{padding:.5rem 1.2rem;font-size:1.3rem;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:.5rem;cursor:pointer}
+#ov{position:fixed;inset:0;display:grid;place-items:center;padding:2rem;text-align:center;background:rgba(10,22,52,.93)}
+#ov-t{margin:0;font-size:clamp(3rem,10vw,6rem);font-weight:700;color:var(--gold);line-height:1.05}
+#ov-s{margin:1rem 0 0;font-size:1.4rem}
+@media (prefers-reduced-motion:reduce){#players li{transition:none}}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le coup fatal – Les 12 coups de midi</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕛%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="setup">
+  <div class="wrap">
+    <h1>Le coup fatal</h1>
+    <p class="lead">Console de l’animateur pour Les 12 coups de midi.</p>
+
+    <div class="row">
+      <label for="n">Nombre de joueurs</label>
+      <div class="stepper">
+        <button type="button" id="minus" aria-label="Un joueur de moins">−</button>
+        <input id="n" type="number" min="2" max="12" value="4">
+        <button type="button" id="plus" aria-label="Un joueur de plus">+</button>
+      </div>
+    </div>
+
+    <div class="row">
+      <label for="secs">Temps par joueur (secondes)</label>
+      <input id="secs" class="num" type="number" min="5" max="600" value="60">
+    </div>
+
+    <div class="row">
+      <span class="label">Niveau des questions</span>
+      <div class="chips">
+        <label class="chip"><input class="lv" type="checkbox" value="1" checked>Débutant</label>
+        <label class="chip"><input class="lv" type="checkbox" value="2" checked>Confirmé</label>
+        <label class="chip"><input class="lv" type="checkbox" value="3">Expert</label>
+      </div>
+    </div>
+
+    <button id="go" class="primary" disabled>Lancer la partie</button>
+    <p id="count" class="muted" aria-live="polite">Chargement des questions…</p>
+    <p id="err" class="err" hidden>Impossible de charger les questions. Ouvrez le site via GitHub Pages ou un serveur local, pas en double-cliquant sur le fichier.</p>
+
+    <p class="muted small">Pendant la partie : <kbd>Entrée</kbd> bonne réponse, <kbd>Espace</kbd> mauvaise réponse, <kbd>P</kbd> pause.</p>
+    <p class="muted small credit">Questions de <a href="https://www.openquizzdb.org/">OpenQuizzDB</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>.</p>
+  </div>
+</main>
+
+<main id="game" hidden>
+  <ol id="players" aria-label="Chronos des joueurs"></ol>
+  <section id="card" aria-live="polite">
+    <p id="theme" class="muted"></p>
+    <h2 id="q"></h2>
+    <p id="a"></p>
+    <p id="n-an" class="muted"></p>
+  </section>
+  <div class="controls">
+    <button id="b-ok"><kbd>Entrée</kbd> Bonne réponse</button>
+    <button id="b-ko"><kbd>Espace</kbd> Mauvaise réponse</button>
+    <button id="b-p"><kbd>P</kbd> Pause</button>
+  </div>
+  <div id="ov" hidden><div><p id="ov-t"></p><p id="ov-s"></p></div></div>
+</main>
+
+<main id="end" hidden>
+  <div class="wrap center">
+    <p class="muted">Fin du coup fatal</p>
+    <h1 id="win"></h1>
+    <p id="win-s" class="lead"></p>
+    <button id="again" class="primary">Nouvelle partie <kbd>N</kbd></button>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
