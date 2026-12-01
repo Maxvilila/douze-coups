@@ -12,8 +12,13 @@ function updateCount() {
   $("#count").textContent = pool.length ? k.toLocaleString("fr-FR") + " questions disponibles" : "";
   $("#go").disabled = !k;
 }
-fetch("data/questions.json").then(r => r.json()).then(d => { pool = d; updateCount(); })
-  .catch(() => { $("#err").hidden = false; $("#count").hidden = true; });
+Promise.all([
+  fetch("data/questions_faciles.json").then(r => { if (!r.ok) throw new Error("questions_faciles.json"); return r.json(); }),
+  fetch("data/questions.json").then(r => { if (!r.ok) throw new Error("questions.json"); return r.json(); })
+]).then(([easy, regular]) => {
+  pool = [...easy, ...regular];
+  updateCount();
+}).catch(() => { $("#err").hidden = false; $("#count").hidden = true; });
 document.querySelectorAll(".lv").forEach(e => e.onchange = updateCount);
 const setN = v => $("#n").value = Math.min(12, Math.max(2, v));
 $("#minus").onclick = () => setN(+$("#n").value - 1);
@@ -39,7 +44,7 @@ function nextQ() {
   $("#theme").textContent = S.q.t.replace(/\s*\(.*\)\s*$/, "");
   $("#q").textContent = S.q.q;
   $("#a").textContent = S.q.a;
-  $("#n-an").textContent = S.q.n;
+  $("#n-an").textContent = S.q.n || "";
 }
 
 function nextPlayer() {
