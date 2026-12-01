@@ -5,7 +5,7 @@ Site statique pour animer Les 12 coups de midi. Mode disponible : **le coup fata
 ## Règles implémentées
 
 1. On choisit le nombre de joueurs (2 à 12), le temps par joueur (60 s par défaut) et le niveau des questions.
-2. Le niveau **Très facile** est sélectionné par défaut et propose une banque de 316 questions originales réparties en 11 thèmes.
+2. Le niveau **Très facile** est sélectionné par défaut et propose une banque de 947 questions originales réparties en 18 thèmes.
 3. Les niveaux Débutant, Confirmé et Expert donnent accès à la banque complémentaire OpenQuizzDB ; ils peuvent être activés en plus du niveau Très facile.
 4. Une question s’affiche avec sa réponse (visible par l’animateur uniquement, c’est lui qui lit la question).
 5. Pendant que le joueur répond, son chrono tourne.
