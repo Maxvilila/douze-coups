@@ -1,0 +1,2214 @@
+[
+  {
+    "q": "Quel animal miaule ?",
+    "a": "Le chat",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal aboie ?",
+    "a": "Le chien",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal hennit ?",
+    "a": "Le cheval",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal meugle ?",
+    "a": "La vache",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal bêle ?",
+    "a": "Le mouton",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal coasse ?",
+    "a": "La grenouille",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal rugit ?",
+    "a": "Le lion",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal possède une longue trompe ?",
+    "a": "L'éléphant",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal porte une coquille sur son dos ?",
+    "a": "L'escargot",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel insecte fabrique du miel ?",
+    "a": "L'abeille",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal ronronne souvent ?",
+    "a": "Le chat",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal a des rayures noires et blanches ?",
+    "a": "Le zèbre",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est souvent surnommé le roi des animaux ?",
+    "a": "Le lion",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal a un très long cou ?",
+    "a": "La girafe",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal transporte son petit dans une poche ?",
+    "a": "Le kangourou",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est connu pour sa carapace ?",
+    "a": "La tortue",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal possède huit bras ?",
+    "a": "La pieuvre",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal tisse des toiles ?",
+    "a": "L'araignée",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est noir et blanc et mange du bambou ?",
+    "a": "Le panda",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal donne de la laine ?",
+    "a": "Le mouton",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal vit dans une ruche ?",
+    "a": "L'abeille",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est le petit du chien ?",
+    "a": "Le chiot",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Comment appelle-t-on le petit du chat ?",
+    "a": "Le chaton",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Comment appelle-t-on le petit de la vache ?",
+    "a": "Le veau",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Comment appelle-t-on le petit du cheval ?",
+    "a": "Le poulain",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal vit dans la mer et possède des nageoires ?",
+    "a": "Le poisson",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est célèbre pour ses bosses dans le désert ?",
+    "a": "Le dromadaire",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal peut changer de couleur pour se camoufler ?",
+    "a": "Le caméléon",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal porte des bois sur sa tête ?",
+    "a": "Le cerf",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est connu pour sa lenteur et sa coquille ?",
+    "a": "L'escargot",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel grand mammifère marin est le plus grand animal connu ?",
+    "a": "La baleine bleue",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel oiseau est souvent associé au symbole de la paix ?",
+    "a": "La colombe",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal aboie parfois pour garder une maison ?",
+    "a": "Le chien",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal vit dans une tanière et aime le miel dans les histoires ?",
+    "a": "L'ours",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal saute et vit souvent près des étangs ?",
+    "a": "La grenouille",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal possède une crinière et vit notamment en Afrique ?",
+    "a": "Le lion",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est élevé pour produire des œufs ?",
+    "a": "La poule",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est surnommé le meilleur ami de l'homme ?",
+    "a": "Le chien",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal a des piquants sur le dos ?",
+    "a": "Le hérisson",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quel animal est connu pour construire des barrages ?",
+    "a": "Le castor",
+    "n": "",
+    "d": 0,
+    "t": "Animaux"
+  },
+  {
+    "q": "Quelle est la capitale de la France ?",
+    "a": "Paris",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Dans quel pays se trouve Paris ?",
+    "a": "En France",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de l'Italie ?",
+    "a": "Rome",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de l'Espagne ?",
+    "a": "Madrid",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de l'Allemagne ?",
+    "a": "Berlin",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Royaume-Uni ?",
+    "a": "Londres",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Japon ?",
+    "a": "Tokyo",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Portugal ?",
+    "a": "Lisbonne",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Belgique ?",
+    "a": "Bruxelles",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Canada ?",
+    "a": "Ottawa",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Grèce ?",
+    "a": "Athènes",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de l'Irlande ?",
+    "a": "Dublin",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Russie ?",
+    "a": "Moscou",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Chine ?",
+    "a": "Pékin",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Maroc ?",
+    "a": "Rabat",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Sénégal ?",
+    "a": "Dakar",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Tunisie ?",
+    "a": "Tunis",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Norvège ?",
+    "a": "Oslo",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Suède ?",
+    "a": "Stockholm",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Danemark ?",
+    "a": "Copenhague",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de l'Autriche ?",
+    "a": "Vienne",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale des Pays-Bas ?",
+    "a": "Amsterdam",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Pologne ?",
+    "a": "Varsovie",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de la Corée du Sud ?",
+    "a": "Séoul",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale de l'Argentine ?",
+    "a": "Buenos Aires",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle est la capitale du Mexique ?",
+    "a": "Mexico",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Sur quel continent se trouve la France ?",
+    "a": "En Europe",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Sur quel continent se trouve le Brésil ?",
+    "a": "En Amérique du Sud",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+    "a": "En Égypte",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Dans quel pays se trouve la Grande Muraille ?",
+    "a": "En Chine",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Dans quelle ville peut-on voir la tour Eiffel ?",
+    "a": "À Paris",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quel fleuve traverse Paris ?",
+    "a": "La Seine",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quelle mer borde le sud de la France ?",
+    "a": "La mer Méditerranée",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quel est le plus grand océan du monde ?",
+    "a": "L'océan Pacifique",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quel pays a la forme d'une botte sur la carte ?",
+    "a": "L'Italie",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Dans quelle ville se trouve le Colisée ?",
+    "a": "À Rome",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Dans quelle ville se trouve Big Ben ?",
+    "a": "À Londres",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quel pays a pour capitale Tokyo ?",
+    "a": "Le Japon",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quel pays a pour capitale Madrid ?",
+    "a": "L'Espagne",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quel pays a pour capitale Berlin ?",
+    "a": "L'Allemagne",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Quel pays a pour capitale Lisbonne ?",
+    "a": "Le Portugal",
+    "n": "",
+    "d": 0,
+    "t": "Géographie"
+  },
+  {
+    "q": "Combien font 1 + 1 ?",
+    "a": "2",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 2 + 2 ?",
+    "a": "4",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 3 + 2 ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 5 + 5 ?",
+    "a": "10",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 10 - 3 ?",
+    "a": "7",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 10 - 5 ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 4 + 4 ?",
+    "a": "8",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 6 + 3 ?",
+    "a": "9",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 2 × 3 ?",
+    "a": "6",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 5 × 2 ?",
+    "a": "10",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 10 ÷ 2 ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Quel nombre vient juste après 9 ?",
+    "a": "10",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Quel nombre vient juste avant 20 ?",
+    "a": "19",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 100 ÷ 10 ?",
+    "a": "10",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Quelle est la moitié de 10 ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Quelle est la moitié de 20 ?",
+    "a": "10",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien de côtés possède un triangle ?",
+    "a": "3",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien de côtés possède un carré ?",
+    "a": "4",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien de côtés possède un hexagone ?",
+    "a": "6",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien de doigts avons-nous normalement sur une main ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien de roues a un vélo classique ?",
+    "a": "2",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien de roues a une voiture classique ?",
+    "a": "4",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 7 + 3 ?",
+    "a": "10",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 9 - 4 ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Combien font 3 × 3 ?",
+    "a": "9",
+    "n": "",
+    "d": 0,
+    "t": "Calcul"
+  },
+  {
+    "q": "Avec quel organe voyons-nous ?",
+    "a": "Les yeux",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Avec quel organe entendons-nous ?",
+    "a": "Les oreilles",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Avec quelle partie du corps sentons-nous les odeurs ?",
+    "a": "Le nez",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Avec quelle partie du corps goûtons-nous les aliments ?",
+    "a": "La langue",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel organe fait circuler le sang dans le corps ?",
+    "a": "Le cœur",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quels organes nous permettent de respirer ?",
+    "a": "Les poumons",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel organe se trouve dans la tête et commande le corps ?",
+    "a": "Le cerveau",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle partie du corps nous permet de marcher ?",
+    "a": "Les jambes",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Combien de jambes possède normalement un être humain ?",
+    "a": "Deux",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle partie du corps protège le crâne ?",
+    "a": "Les os du crâne",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Comment appelle-t-on l'ensemble des os du corps ?",
+    "a": "Le squelette",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel liquide rouge circule dans nos veines ?",
+    "a": "Le sang",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle est la formule chimique de l'eau ?",
+    "a": "H2O",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Comment appelle-t-on l'eau à l'état solide ?",
+    "a": "La glace",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "À quelle température l'eau gèle-t-elle normalement ?",
+    "a": "À 0 °C",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel astre nous apporte de la lumière pendant la journée ?",
+    "a": "Le Soleil",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Comment s'appelle le satellite naturel de la Terre ?",
+    "a": "La Lune",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle planète habitons-nous ?",
+    "a": "La Terre",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle étoile se trouve au centre de notre système solaire ?",
+    "a": "Le Soleil",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel gaz respirons-nous pour vivre ?",
+    "a": "L'oxygène",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel instrument sert à mesurer la température ?",
+    "a": "Le thermomètre",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle force nous attire vers le sol ?",
+    "a": "La gravité",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel métal est souvent attiré par un aimant ?",
+    "a": "Le fer",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle partie d'une plante absorbe l'eau dans la terre ?",
+    "a": "Les racines",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "De quoi une plante a-t-elle besoin pour pousser ?",
+    "a": "D'eau et de lumière",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel gaz les plantes absorbent-elles notamment pour leur croissance ?",
+    "a": "Le dioxyde de carbone",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel organe utilisons-nous pour mâcher ?",
+    "a": "Les dents",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quelle partie du corps recouvre et protège tout le corps ?",
+    "a": "La peau",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Combien de sens distingue-t-on traditionnellement ?",
+    "a": "Cinq",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel phénomène lumineux peut-on voir pendant un orage ?",
+    "a": "Un éclair",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Comment appelle-t-on une eau qui tombe du ciel sous forme de gouttes ?",
+    "a": "La pluie",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Comment appelle-t-on l'eau gelée qui tombe parfois du ciel en flocons ?",
+    "a": "La neige",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Comment appelle-t-on le passage de l'eau liquide en vapeur ?",
+    "a": "L'évaporation",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel astre tourne autour de la Terre ?",
+    "a": "La Lune",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Combien de pattes a généralement un insecte ?",
+    "a": "Six",
+    "n": "",
+    "d": 0,
+    "t": "Corps humain et sciences"
+  },
+  {
+    "q": "Quel fruit jaune et allongé épluche-t-on avant de le manger ?",
+    "a": "La banane",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel fruit utilise-t-on pour faire du jus d'orange ?",
+    "a": "L'orange",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel fruit sert souvent à fabriquer le cidre ?",
+    "a": "La pomme",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel fruit est l'ingrédient principal du guacamole ?",
+    "a": "L'avocat",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "À partir de quelle fève fabrique-t-on le chocolat ?",
+    "a": "Le cacao",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel insecte produit le miel ?",
+    "a": "L'abeille",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel aliment est indispensable pour préparer une omelette ?",
+    "a": "Les œufs",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quelle céréale utilise-t-on souvent pour faire de la farine à pain ?",
+    "a": "Le blé",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel aliment blanc boit-on souvent au petit-déjeuner et qui vient de la vache ?",
+    "a": "Le lait",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "À partir de quel fruit obtient-on l'huile d'olive ?",
+    "a": "L'olive",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel aliment est fabriqué à partir de lait et peut être râpé ?",
+    "a": "Le fromage",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel produit laitier mange-t-on souvent à la petite cuillère ?",
+    "a": "Le yaourt",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel fruit jaune et acide utilise-t-on pour faire de la limonade ?",
+    "a": "Le citron",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel légume orange les lapins aiment-ils dans les dessins animés ?",
+    "a": "La carotte",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel tubercule utilise-t-on pour faire des frites ?",
+    "a": "La pomme de terre",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel ingrédient donne souvent sa couleur rouge à la sauce des pâtes ?",
+    "a": "La tomate",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel aliment tartine-t-on souvent avec du beurre au petit-déjeuner ?",
+    "a": "Le pain",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Comment appelle-t-on du pain passé au grille-pain ?",
+    "a": "Du pain grillé",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel plat italien rond est souvent garni de fromage et de tomate ?",
+    "a": "La pizza",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel plat japonais est souvent préparé avec du riz et du poisson ?",
+    "a": "Les sushi",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel aliment sucré est fabriqué par les abeilles ?",
+    "a": "Le miel",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel fruit rouge possède de petits grains à sa surface ?",
+    "a": "La fraise",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel fruit pousse en grappes et peut être noir, blanc ou rouge ?",
+    "a": "Le raisin",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel aliment utilise-t-on pour saler un plat ?",
+    "a": "Le sel",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quelle boisson chaude prépare-t-on avec des feuilles de thé ?",
+    "a": "Le thé",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quelle boisson chaude prépare-t-on avec des grains moulus ?",
+    "a": "Le café",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel dessert glacé mange-t-on souvent en été ?",
+    "a": "La glace",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel ingrédient fait généralement lever une pâte à pain ?",
+    "a": "La levure",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel fruit est l'ingrédient principal d'une compote classique ?",
+    "a": "La pomme",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel légume utilise-t-on souvent pour préparer une soupe de potiron ?",
+    "a": "Le potiron",
+    "n": "",
+    "d": 0,
+    "t": "Cuisine et aliments"
+  },
+  {
+    "q": "Quel objet utilise-t-on pour connaître l'heure ?",
+    "a": "Une horloge",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel appareil garde les aliments au frais ?",
+    "a": "Le réfrigérateur",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet utilise-t-on pour se protéger de la pluie ?",
+    "a": "Un parapluie",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Avec quoi se brosse-t-on les dents ?",
+    "a": "Une brosse à dents",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet utilise-t-on pour couper une feuille de papier ?",
+    "a": "Des ciseaux",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet ouvre une porte fermée à clé ?",
+    "a": "Une clé",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Avec quoi s'essuie-t-on après la douche ?",
+    "a": "Une serviette",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel appareil permet d'appeler une personne à distance ?",
+    "a": "Un téléphone",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel meuble utilise-t-on pour dormir ?",
+    "a": "Un lit",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Sur quel meuble s'assoit-on à table ?",
+    "a": "Une chaise",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel appareil lave les vêtements ?",
+    "a": "Une machine à laver",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel outil sert à enfoncer un clou ?",
+    "a": "Un marteau",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet utilise-t-on pour balayer le sol ?",
+    "a": "Un balai",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet permet d'éclairer une pièce ?",
+    "a": "Une lampe",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet porte-t-on aux pieds pour marcher dehors ?",
+    "a": "Des chaussures",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet utilise-t-on pour écrire au tableau blanc ?",
+    "a": "Un feutre",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel meuble sert à ranger des livres ?",
+    "a": "Une bibliothèque",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet protège la tête à vélo ?",
+    "a": "Un casque",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel appareil sert à prendre des photos ?",
+    "a": "Un appareil photo",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet utilise-t-on pour se peigner les cheveux ?",
+    "a": "Un peigne",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel objet sert à sécher les cheveux avec de l'air chaud ?",
+    "a": "Un sèche-cheveux",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel véhicule possède deux roues et des pédales ?",
+    "a": "Un vélo",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel véhicule circule sur des rails ?",
+    "a": "Un train",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quel véhicule vole dans le ciel avec des ailes ?",
+    "a": "Un avion",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Comment appelle-t-on une maison construite avec de la neige et de la glace ?",
+    "a": "Un igloo",
+    "n": "",
+    "d": 0,
+    "t": "Objets et vie quotidienne"
+  },
+  {
+    "q": "Quelle est la première lettre de l'alphabet ?",
+    "a": "A",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quelle est la dernière lettre de l'alphabet ?",
+    "a": "Z",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Combien de lettres compte l'alphabet français ?",
+    "a": "26",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel signe met-on à la fin d'une question ?",
+    "a": "Un point d'interrogation",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le pluriel du mot « chat » ?",
+    "a": "Chats",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le pluriel du mot « cheval » ?",
+    "a": "Chevaux",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le féminin du mot « roi » ?",
+    "a": "Reine",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le féminin du mot « acteur » ?",
+    "a": "Actrice",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le contraire de « grand » ?",
+    "a": "Petit",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le contraire de « chaud » ?",
+    "a": "Froid",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le contraire de « jour » ?",
+    "a": "Nuit",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel mot signifie la même chose qu'un autre mot ?",
+    "a": "Un synonyme",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Comment appelle-t-on un mot de sens contraire à un autre ?",
+    "a": "Un antonyme",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quelle langue parle-t-on principalement en Espagne ?",
+    "a": "L'espagnol",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quelle langue parle-t-on principalement au Brésil ?",
+    "a": "Le portugais",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Comment dit-on « bonjour » en anglais ?",
+    "a": "Hello",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quelle lettre commence le mot « soleil » ?",
+    "a": "S",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quelle lettre termine le mot « maison » ?",
+    "a": "N",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le féminin de « chien » ?",
+    "a": "Chienne",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le masculin de « reine » ?",
+    "a": "Roi",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Comment appelle-t-on une personne qui écrit des livres ?",
+    "a": "Un écrivain",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le contraire de « ouvrir » ?",
+    "a": "Fermer",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel est le contraire de « rapide » ?",
+    "a": "Lent",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel mot désigne une personne qui soigne les dents ?",
+    "a": "Dentiste",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Comment appelle-t-on un ensemble de mots qui forme une idée ?",
+    "a": "Une phrase",
+    "n": "",
+    "d": 0,
+    "t": "Français et mots"
+  },
+  {
+    "q": "Quel sport se joue avec un ballon rond et des buts ?",
+    "a": "Le football",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport se joue avec un ballon et un panier ?",
+    "a": "Le basket-ball",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport se joue avec une raquette et une balle jaune ?",
+    "a": "Le tennis",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport consiste à se déplacer dans l'eau ?",
+    "a": "La natation",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport pratique-t-on avec un vélo ?",
+    "a": "Le cyclisme",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport pratique-t-on sur des skis ?",
+    "a": "Le ski",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport utilise des gants et un ring ?",
+    "a": "La boxe",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport se joue avec un ballon ovale ?",
+    "a": "Le rugby",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport se joue au-dessus d'un filet avec les mains ?",
+    "a": "Le volley-ball",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport se joue avec une petite balle et des raquettes autour d'une table ?",
+    "a": "Le tennis de table",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport utilise une raquette et un volant ?",
+    "a": "Le badminton",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport se pratique sur la glace avec une crosse et un palet ?",
+    "a": "Le hockey sur glace",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport consiste à monter à cheval ?",
+    "a": "L'équitation",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quelle couleur de carton signifie l'expulsion au football ?",
+    "a": "Rouge",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Combien de joueurs une équipe de football aligne-t-elle sur le terrain au coup d'envoi ?",
+    "a": "11",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Combien de joueurs d'une équipe de basket sont sur le terrain en même temps ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Combien d'anneaux comporte le symbole des Jeux olympiques ?",
+    "a": "5",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quelle course cycliste célèbre se déroule chaque été en France ?",
+    "a": "Le Tour de France",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport consiste à faire tomber toutes les quilles avec une boule ?",
+    "a": "Le bowling",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Quel sport consiste à glisser sur les vagues avec une planche ?",
+    "a": "Le surf",
+    "n": "",
+    "d": 0,
+    "t": "Sports"
+  },
+  {
+    "q": "Combien y a-t-il de jours dans une semaine ?",
+    "a": "7",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien y a-t-il de mois dans une année ?",
+    "a": "12",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien y a-t-il d'heures dans une journée ?",
+    "a": "24",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien y a-t-il de minutes dans une heure ?",
+    "a": "60",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien y a-t-il de secondes dans une minute ?",
+    "a": "60",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel jour vient après lundi ?",
+    "a": "Mardi",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel jour vient après vendredi ?",
+    "a": "Samedi",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel mois vient après juin ?",
+    "a": "Juillet",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel mois vient après avril ?",
+    "a": "Mai",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel mois vient avant janvier ?",
+    "a": "Décembre",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel mois fête-t-on Noël ?",
+    "a": "Décembre",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "En quel mois célèbre-t-on Halloween ?",
+    "a": "Octobre",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quelle saison vient après le printemps ?",
+    "a": "L'été",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quelle saison vient après l'été ?",
+    "a": "L'automne",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quelle saison vient après l'automne ?",
+    "a": "L'hiver",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quelle saison vient après l'hiver ?",
+    "a": "Le printemps",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien de mois y a-t-il dans un trimestre ?",
+    "a": "3",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Comment appelle-t-on une période de 100 ans ?",
+    "a": "Un siècle",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien de jours compte une année non bissextile ?",
+    "a": "365",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien de jours compte une année bissextile ?",
+    "a": "366",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel jour célèbre-t-on le 1er janvier ?",
+    "a": "Le jour de l'An",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel jour vient juste avant dimanche ?",
+    "a": "Samedi",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel mois vient juste avant septembre ?",
+    "a": "Août",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Combien de semaines compte environ une année ?",
+    "a": "52",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Comment appelle-t-on le moment où le Soleil se couche ?",
+    "a": "Le coucher du soleil",
+    "n": "",
+    "d": 0,
+    "t": "Temps et calendrier"
+  },
+  {
+    "q": "Quel animal est Mickey Mouse ?",
+    "a": "Une souris",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment s'appelle le chien de Tintin ?",
+    "a": "Milou",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel animal est Garfield ?",
+    "a": "Un chat",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel animal est Simba dans Le Roi lion ?",
+    "a": "Un lion",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel animal est Bambi ?",
+    "a": "Un faon",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel est le nom du garçon sorcier de la saga créée par J. K. Rowling ?",
+    "a": "Harry Potter",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment s'appelle l'école de sorcellerie de Harry Potter ?",
+    "a": "Poudlard",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment s'appelle le bonhomme de neige dans La Reine des neiges ?",
+    "a": "Olaf",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment s'appelle le cow-boy dans Toy Story ?",
+    "a": "Woody",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel est le nom de la marionnette dont le nez s'allonge quand elle ment ?",
+    "a": "Pinocchio",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel animal est Winnie l'Ourson ?",
+    "a": "Un ours",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel animal est Jerry dans Tom et Jerry ?",
+    "a": "Une souris",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel animal est Tom dans Tom et Jerry ?",
+    "a": "Un chat",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel super-héros grimpe aux murs et lance des toiles ?",
+    "a": "Spider-Man",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel super-héros porte un grand S sur la poitrine ?",
+    "a": "Superman",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel groupe de personnages bleus vit dans des maisons-champignons ?",
+    "a": "Les Schtroumpfs",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "De quelle couleur sont les Schtroumpfs ?",
+    "a": "Bleus",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel instrument possède des touches noires et blanches ?",
+    "a": "Le piano",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel instrument de musique possède généralement six cordes ?",
+    "a": "La guitare",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Avec quoi frappe-t-on une batterie ?",
+    "a": "Des baguettes",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel peintre a réalisé La Joconde ?",
+    "a": "Léonard de Vinci",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment appelle-t-on une personne qui joue dans un film ?",
+    "a": "Un acteur ou une actrice",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment appelle-t-on le lieu où l'on va voir un film sur grand écran ?",
+    "a": "Le cinéma",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel héros de bande dessinée porte une moustache et vit avec Obélix ?",
+    "a": "Astérix",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment s'appelle le compagnon d'Astérix ?",
+    "a": "Obélix",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel instrument utilise-t-on souvent pour jouer du rock avec des cordes ?",
+    "a": "La guitare",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel art consiste à représenter des personnages et des paysages avec des couleurs ?",
+    "a": "La peinture",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Comment appelle-t-on une personne qui dirige un orchestre ?",
+    "a": "Un chef d'orchestre",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Quel art consiste à raconter une histoire avec des images et des bulles ?",
+    "a": "La bande dessinée",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "Dans quel célèbre dessin animé trouve-t-on un poisson nommé Némo ?",
+    "a": "Le Monde de Némo",
+    "n": "",
+    "d": 0,
+    "t": "Culture, musique et loisirs"
+  },
+  {
+    "q": "De quelle couleur est généralement l'herbe ?",
+    "a": "Verte",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "De quelle couleur est la neige fraîche ?",
+    "a": "Blanche",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "De quelle couleur est souvent représenté le ciel par beau temps ?",
+    "a": "Bleu",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Combien de couleurs compte traditionnellement un arc-en-ciel ?",
+    "a": "7",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quelle saison est connue pour la chute des feuilles ?",
+    "a": "L'automne",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Comment appelle-t-on l'endroit où un fleuve commence ?",
+    "a": "La source",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quel arbre donne des pommes ?",
+    "a": "Le pommier",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quel arbre produit des glands ?",
+    "a": "Le chêne",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Que récoltent les abeilles dans les fleurs pour fabriquer du miel ?",
+    "a": "Du nectar",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Comment appelle-t-on le bébé de la grenouille au début de sa vie ?",
+    "a": "Un têtard",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Comment appelle-t-on une grande étendue de sable très sèche ?",
+    "a": "Un désert",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quel phénomène coloré peut apparaître dans le ciel après la pluie ?",
+    "a": "Un arc-en-ciel",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quelle partie d'un arbre porte les feuilles ?",
+    "a": "Les branches",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quelle partie d'une fleur peut devenir un fruit ?",
+    "a": "Le pistil",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quel astre éclaire la Terre la nuit ?",
+    "a": "La Lune",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Comment appelle-t-on l'eau qui tombe sous forme de petits cristaux blancs ?",
+    "a": "La neige",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quelle saison est généralement la plus chaude en France ?",
+    "a": "L'été",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quel phénomène naturel fait bouger les feuilles des arbres ?",
+    "a": "Le vent",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Comment appelle-t-on une étendue d'eau entourée de terre ?",
+    "a": "Un lac",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  },
+  {
+    "q": "Quel type de plante a un tronc et des branches ?",
+    "a": "Un arbre",
+    "n": "",
+    "d": 0,
+    "t": "Nature et couleurs"
+  }
+]
