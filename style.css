@@ -47,7 +47,9 @@ li.out{opacity:.3} li.out .nm{text-decoration:line-through}
 #theme,#n-an{margin:0;font-size:1rem}
 .controls{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center}
 .controls button{padding:.5rem 1.2rem;font-size:1.3rem;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:.5rem;cursor:pointer}
-#ov{position:fixed;inset:0;display:grid;place-items:center;padding:2rem;text-align:center;background:rgba(10,22,52,.93)}
+#b-settings{position:fixed;top:1rem;right:1rem;z-index:20;padding:.45rem .85rem;font-size:1.2rem;color:var(--ink);background:rgba(10,22,52,.9);border:2px solid var(--line);border-radius:.5rem;cursor:pointer}
+#b-settings:hover{border-color:var(--gold);color:var(--gold)}
+#ov{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:2rem;text-align:center;background:rgba(10,22,52,.93)}
 #ov-t{margin:0;font-size:clamp(3rem,10vw,6rem);font-weight:700;color:var(--gold);line-height:1.05}
 #ov-s{margin:1rem 0 0;font-size:1.4rem}
 @media (prefers-reduced-motion:reduce){#players li{transition:none}}
