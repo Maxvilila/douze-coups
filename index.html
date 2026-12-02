@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Lora:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261202-1">
 </head>
 <body>
 
@@ -44,12 +44,13 @@
     <p id="count" class="muted" aria-live="polite">Chargement des questions…</p>
     <p id="err" class="err" hidden>Impossible de charger les questions. Ouvrez le site via GitHub Pages ou un serveur local, pas en double-cliquant sur le fichier.</p>
 
-    <p class="muted small">Pendant la partie : <kbd>Entrée</kbd> bonne réponse, <kbd>Espace</kbd> mauvaise réponse, <kbd>P</kbd> pause.</p>
+    <p class="muted small">Pendant la partie : <kbd>Entrée</kbd> bonne réponse, <kbd>Espace</kbd> mauvaise réponse, <kbd>P</kbd> pause. Les questions déjà posées ne reviennent pas avant épuisement des niveaux sélectionnés.</p>
     <p class="muted small credit">Questions « Très facile » originales. Questions « Facile » et « Intermédiaire » issues de <a href="https://quizzapi.jomoreschi.fr/">Quiz API v2 - Jonathan Moreschi</a> (https://quizzapi.jomoreschi.fr/). Usage non commercial.</p>
   </div>
 </main>
 
 <main id="game" hidden>
+  <button id="b-settings" type="button" aria-label="Revenir aux réglages">⚙ Réglages</button>
   <ol id="players" aria-label="Chronos des joueurs"></ol>
   <section id="card" aria-live="polite">
     <p id="theme" class="muted"></p>
@@ -74,6 +75,6 @@
   </div>
 </main>
 
-<script src="app.js?v=20261202-2"></script>
+<script src="app.js?v=20261202-3"></script>
 </body>
 </html>
