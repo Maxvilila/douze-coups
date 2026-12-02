@@ -51,12 +51,12 @@ async function loadQuestions() {
   pool = pool.filter(q => {
     const key = String(q.q || "")
       .normalize("NFD")
-      .replace(/[\\u0300-\\u036f]/g, "")
+      .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
       .replace(/[’‘`]/g, "'")
       .replace(/[^a-z0-9]+/g, " ")
       .trim()
-      .replace(/\\s+/g, " ");
+      .replace(/\s+/g, " ");
     if (!key || seen.has(key)) return false;
     seen.add(key);
     return true;
