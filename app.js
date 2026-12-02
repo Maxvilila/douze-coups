@@ -7,13 +7,18 @@ const levels = () => [...document.querySelectorAll(".lv:checked")].map(e => +e.v
 let pool = [], S = null;
 
 /* ---------- Chargement indépendant des banques ---------- */
-async function loadBank(path) {
+async function loadBank(path, defaultDifficulty = null) {
   const response = await fetch(path, { cache: "no-store" });
   if (!response.ok) throw new Error(path + " : HTTP " + response.status);
   const data = await response.json();
   if (!Array.isArray(data)) throw new Error(path + " : format JSON invalide");
   return data.filter(q => q && typeof q.q === "string" && typeof q.a === "string")
-    .map(q => ({...q, d: Number(q.d)}));
+    .map(q => ({
+      ...q,
+      n: typeof q.n === "string" ? q.n : "",
+      d: q.d == null ? Number(defaultDifficulty ?? 0) : Number(q.d),
+      t: typeof q.t === "string" ? q.t : "Culture générale"
+    }));
 }
 
 function updateCount() {
@@ -25,21 +30,38 @@ function updateCount() {
 async function loadQuestions() {
   $("#count").textContent = "Chargement des questions…";
   const banks = [
-    "data/questions_faciles.json?v=20261201-2",
-    "data/questions_faciles_2.json?v=20261201-2",
-    "data/questions.json?v=20261201-2"
+    {path:"data/questions_faciles.json?v=20261202-1"},
+    {path:"data/questions_faciles_2.json?v=20261202-1"},
+    {path:"data/questions_quizzapi_facile.json?v=20261202-1", difficulty:1},
+    {path:"data/questions_quizzapi_normal.json?v=20261202-1", difficulty:2}
   ];
   const errors = [];
-  for (const path of banks) {
+  for (const bank of banks) {
     try {
-      const loaded = await loadBank(path);
+      const loaded = await loadBank(bank.path, bank.difficulty);
       pool.push(...loaded);
       updateCount();
     } catch (error) {
       console.warn("Banque de questions non chargée :", error);
-      errors.push(path);
+      errors.push(bank.path);
     }
   }
+  // Les banques originales sont prioritaires ; les questions identiques ne sont conservées qu'une fois.
+  const seen = new Set();
+  pool = pool.filter(q => {
+    const key = String(q.q || "")
+      .normalize("NFD")
+      .replace(/[\\u0300-\\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[’‘`]/g, "'")
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim()
+      .replace(/\\s+/g, " ");
+    if (!key || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  updateCount();
   if (!pool.length) {
     $("#count").textContent = "Aucune question n'a pu être chargée.";
     $("#err").hidden = false;
