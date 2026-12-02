@@ -48,4 +48,4 @@ Le site sera disponible sur `https://<ton-pseudo>.github.io/douze-coups/` après
 
 Les 947 questions du niveau **Très facile** ont été rédigées pour ce projet.
 
-Les banques **Facile** et **Intermédiaire** proviennent de [Quiz API v2 – Jonathan Moreschi](https://quizzapi.jomoreschi.fr/). L’attribution est affichée sur la page du jeu. Les conditions de Quiz API v2 limitent l’utilisation à des usages non commerciaux et interdisent notamment de republier la base comme un jeu de données autonome ou de la revendre. Conserver cette attribution et vérifier les conditions de la source avant toute utilisation commerciale.
+Les banques **Facile** et **Intermédiaire** proviennent de Quiz API v2. L’avis d’attribution obligatoire à conserver est : **Quiz API v2 - Jonathan Moreschi (https://quizzapi.jomoreschi.fr/)**. Les conditions de Quiz API v2 limitent l’utilisation à des usages non commerciaux et interdisent notamment de republier la base comme un jeu de données autonome ou de la revendre. Conserver cette attribution et vérifier les conditions de la source avant toute utilisation commerciale.
