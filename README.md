@@ -19,8 +19,8 @@ Site statique pour animer Les 12 coups de midi. Mode disponible : **le coup fata
 ## Banques de questions
 
 - `data/questions_faciles.json` et `data/questions_faciles_2.json` : 947 questions originales, niveau **Très facile**.
-- `data/questions_quizzapi_facile.json` : questions **Facile** importées depuis Quiz API v2.
-- `data/questions_quizzapi_normal.json` : questions **Intermédiaire** importées depuis le niveau normal de Quiz API v2.
+- `data/questions_quizzapi_facile.json` : **218 questions Facile** importées depuis Quiz API v2.
+- `data/questions_quizzapi_normal.json` : **515 questions Intermédiaire** importées depuis le niveau normal de Quiz API v2.
 
 Les questions qui dépendent explicitement des propositions d’un QCM et les doublons ont été écartés. Le jeu élimine aussi les questions dont le texte apparaît déjà dans une banque chargée avant elle : les questions originales restent donc prioritaires.
 
