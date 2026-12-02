@@ -1,10 +1,41 @@
 const $ = s => document.querySelector(s);
 const show = id => ["setup", "game", "end"].forEach(x => $("#" + x).hidden = x !== id);
-const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const fmt = ms => { if (ms < 10000) return (Math.max(ms, 0) / 1000).toFixed(1); const s = Math.ceil(ms / 1000); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
 const levels = () => [...document.querySelectorAll(".lv:checked")].map(e => +e.value);
 
 let pool = [], S = null;
+const QUESTION_HISTORY_KEY = "le-coup-fatal-question-history-v1";
+
+function questionKey(value) {
+  return String(value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[’‘\`]/g, "'")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .replace(/\s+/g, " ");
+}
+
+function loadQuestionHistory() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(QUESTION_HISTORY_KEY) || "[]");
+    return new Set(Array.isArray(stored) ? stored.filter(x => typeof x === "string") : []);
+  } catch (error) {
+    console.warn("Historique des questions indisponible :", error);
+    return new Set();
+  }
+}
+
+const usedQuestionKeys = loadQuestionHistory();
+
+function saveQuestionHistory() {
+  try {
+    localStorage.setItem(QUESTION_HISTORY_KEY, JSON.stringify([...usedQuestionKeys]));
+  } catch (error) {
+    console.warn("Historique des questions non sauvegardé :", error);
+  }
+}
 
 /* ---------- Chargement indépendant des banques ---------- */
 async function loadBank(path, defaultDifficulty = null) {
@@ -49,14 +80,7 @@ async function loadQuestions() {
   // Les banques originales sont prioritaires ; les questions identiques ne sont conservées qu'une fois.
   const seen = new Set();
   pool = pool.filter(q => {
-    const key = String(q.q || "")
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .replace(/[’‘`]/g, "'")
-      .replace(/[^a-z0-9]+/g, " ")
-      .trim()
-      .replace(/\s+/g, " ");
+    const key = questionKey(q.q);
     if (!key || seen.has(key)) return false;
     seen.add(key);
     return true;
@@ -82,19 +106,40 @@ $("#go").onclick = () => {
   const n = Math.min(12, Math.max(2, +$("#n").value || 2));
   const ms = Math.max(5, +$("#secs").value || 60) * 1000;
   S = { players: Array.from({ length: n }, (_, i) => ({ name: "Joueur " + (i + 1), ms })),
-        cur: 0, paused: true, over: false, last: 0, levels: levels(), deck: [], q: null };
+        cur: 0, paused: true, over: false, last: 0, levels: levels(), q: null };
   nextQ(); show("game"); render();
   overlay("Prêt ?", "Appuyez sur P pour lancer le chrono de " + S.players[0].name + ".");
   document.activeElement.blur();
 };
 $("#again").onclick = () => show("setup");
+$("#b-settings").onclick = () => {
+  if (!S || S.over) return;
+  S.paused = true;
+  overlay();
+  show("setup");
+  updateCount();
+};
 
 /* ---------- Partie ---------- */
 const alive = () => S.players.filter(p => p.ms > 0);
 
 function nextQ() {
-  if (!S.deck.length) S.deck = shuffle(pool.filter(q => S.levels.includes(q.d)));
-  S.q = S.deck.pop();
+  const eligible = pool.filter(q => S.levels.includes(q.d));
+  if (!eligible.length) return;
+
+  let remaining = eligible.filter(q => !usedQuestionKeys.has(questionKey(q.q)));
+
+  // Si toutes les questions des niveaux choisis ont déjà été posées, on relance un nouveau cycle.
+  if (!remaining.length) {
+    for (const q of eligible) usedQuestionKeys.delete(questionKey(q.q));
+    saveQuestionHistory();
+    remaining = eligible;
+  }
+
+  S.q = remaining[Math.floor(Math.random() * remaining.length)];
+  usedQuestionKeys.add(questionKey(S.q.q));
+  saveQuestionHistory();
+
   $("#theme").textContent = S.q.t.replace(/\s*\(.*\)\s*$/, "");
   $("#q").textContent = S.q.q;
   $("#a").textContent = S.q.a;
